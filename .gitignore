@@ -1,0 +1,32 @@
+# Data files
+*.csv
+*.xlsx
+*.xls
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# HTML outputs (opcional - descomente se não quiser versionar)
+# *.html
+
+# Temporary files
+*.tmp
+*.temp
